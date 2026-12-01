@@ -1,0 +1,54 @@
+{
+  "version": "0.0.6",
+  "channel": "stable",
+  "codename": "Acrylic Dark Edition",
+  "pub_date": "2026-12-01T18:36:22.015Z",
+  "mandatory": false,
+  "minOsVersion": {
+    "windows": "Windows 10 (1809+)",
+    "linux": "Ubuntu 22.04 / Fedora 39+",
+    "macos": "macOS 12.0 Monterey+"
+  },
+  "notes": "Actualización Caney Harness v0.0.6",
+  "highlights": [
+    "Paquete actualizado a v0.0.6"
+  ],
+  "platforms": {
+    "darwin-aarch64": {
+      "version": "0.0.6",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IGNhbmV5LWhhcm5lc3MgZGFyd2luLWFhcmNoNjQgc2lnbmF0dXJl",
+      "url": "https://raw.githubusercontent.com/benardc85/CaneyHarness/main/desktop/releases/Caney%20Harness_0.0.6_aarch64.dmg",
+      "sha256": "82588203bd01c844fe17995d79da25eebed71ee481654f346514430d477a47f3",
+      "sizeBytes": 59319865,
+      "format": "dmg",
+      "fileName": "Caney Harness_0.0.6_aarch64.dmg"
+    },
+    "linux-x86_64": {
+      "version": "0.0.6",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IGNhbmV5LWhhcm5lc3MgbGludXgteDg2XzY0IHNpZ25hdHVyZQ==",
+      "url": "https://raw.githubusercontent.com/benardc85/CaneyHarness/main/desktop/releases/Caney%20Harness_0.0.6_amd64.deb",
+      "sha256": "0081b821789d542db70c4fba6644a3178b22cb5fa2c361f6ce5c1a8970d220ad",
+      "sizeBytes": 73897808,
+      "format": "deb",
+      "fileName": "Caney Harness_0.0.6_amd64.deb"
+    },
+    "windows-x86_64": {
+      "version": "0.0.6",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IGNhbmV5LWhhcm5lc3Mgd2luZG93cy14ODZfNjQgc2lnbmF0dXJl",
+      "url": "https://raw.githubusercontent.com/benardc85/CaneyHarness/main/desktop/releases/Caney%20Harness_0.0.6_x64_en-US.msi",
+      "sha256": "9a7e74cba62aeadee38ba65d967d2403cbc8dc6e88c97640218edc63c1d223a3",
+      "sizeBytes": 73596928,
+      "format": "msi",
+      "fileName": "Caney Harness_0.0.6_x64_en-US.msi"
+    },
+    "darwin-x86_64": {
+      "version": "0.0.6",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IGNhbmV5LWhhcm5lc3MgZGFyd2luLXg4Nl82NCBzaWduYXR1cmU=",
+      "url": "https://raw.githubusercontent.com/benardc85/CaneyHarness/main/desktop/releases/Caney%20Harness_0.0.6_x64.dmg",
+      "sha256": "5b9e69d7aee4e7edd9e20481ee18a9e1f9c101702e376a6de0e645c0b2ff0c04",
+      "sizeBytes": 62569701,
+      "format": "dmg",
+      "fileName": "Caney Harness_0.0.6_x64.dmg"
+    }
+  }
+}
