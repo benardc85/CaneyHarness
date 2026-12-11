@@ -2,7 +2,7 @@
   "version": "0.1.16",
   "channel": "stable",
   "codename": "Acrylic Dark Edition",
-  "pub_date": "2026-12-11T17:24:30.662Z",
+  "pub_date": "2026-12-11T18:09:27.544Z",
   "mandatory": false,
   "minOsVersion": {
     "windows": "Windows 10 (1809+)",
@@ -18,8 +18,8 @@
       "version": "0.1.16",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IGNhbmV5LWhhcm5lc3MgbGludXgteDg2XzY0IHNpZ25hdHVyZQ==",
       "url": "https://github.com/benardc85/CaneyHarness/releases/download/v0.1.16/Caney.Harness_0.1.16_amd64.deb",
-      "sha256": "95e8abedcdcdb5f15e0eb192116c2e9ed1757e6dd02472fc4954598698457fbd",
-      "sizeBytes": 75530680,
+      "sha256": "8b1ea880ba6e30b6031fb6143268e11cb8d161218129c4abb23811ff65b4abb4",
+      "sizeBytes": 75545482,
       "format": "deb",
       "fileName": "Caney Harness_0.1.16_amd64.deb"
     },
@@ -27,26 +27,26 @@
       "version": "0.1.16",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IGNhbmV5LWhhcm5lc3MgZGFyd2luLWFhcmNoNjQgc2lnbmF0dXJl",
       "url": "https://github.com/benardc85/CaneyHarness/releases/download/v0.1.16/Caney.Harness_0.1.16_aarch64.dmg",
-      "sha256": "992bd95114a3c803d9864c9289ab4ee490a266d324101cffa532680144eb10bc",
-      "sizeBytes": 60967512,
+      "sha256": "43eb9c4816762c4815f3477d0d96aee63a29db490af6f14eeb8546c6fdb7c999",
+      "sizeBytes": 60973044,
       "format": "dmg",
       "fileName": "Caney Harness_0.1.16_aarch64.dmg"
     },
     "windows-x86_64": {
-      "version": "0.1.15",
+      "version": "0.1.16",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IGNhbmV5LWhhcm5lc3Mgd2luZG93cy14ODZfNjQgc2lnbmF0dXJl",
-      "url": "https://github.com/benardc85/CaneyHarness/releases/download/v0.1.15/Caney.Harness_0.1.15_x64-setup.exe",
-      "sha256": "44dc8dfcb932b674651bfa9e31a3749b29c635500d042ca85a9279e135b8ee36",
-      "sizeBytes": 57886240,
+      "url": "https://github.com/benardc85/CaneyHarness/releases/download/v0.1.16/Caney.Harness_0.1.16_x64-setup.exe",
+      "sha256": "606e6727bf2dfdb221675f61a88817acc7b310e9270b766ce71914d6157679f0",
+      "sizeBytes": 57948217,
       "format": "exe",
-      "fileName": "Caney Harness_0.1.15_x64-setup.exe"
+      "fileName": "Caney Harness_0.1.16_x64-setup.exe"
     },
     "darwin-x86_64": {
       "version": "0.1.16",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IGNhbmV5LWhhcm5lc3MgZGFyd2luLXg4Nl82NCBzaWduYXR1cmU=",
       "url": "https://github.com/benardc85/CaneyHarness/releases/download/v0.1.16/Caney.Harness_0.1.16_x64.dmg",
-      "sha256": "1867db9466648347c454c670f4982c14e05676d0dd6c2a95a23bfe3edb85e18e",
-      "sizeBytes": 64187903,
+      "sha256": "ead8dee6a9883dba162dd1169ecb15e6f88e810931e612baf0b716c04a0cff8f",
+      "sizeBytes": 64196143,
       "format": "dmg",
       "fileName": "Caney Harness_0.1.16_x64.dmg"
     }
