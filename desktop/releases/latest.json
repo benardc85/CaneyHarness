@@ -1,8 +1,8 @@
 {
-  "version": "0.1.17",
+  "version": "0.1.18",
   "channel": "stable",
   "codename": "Acrylic Dark Edition",
-  "pub_date": "2026-12-11T18:45:15.770Z",
+  "pub_date": "2026-12-14T16:17:29.349Z",
   "mandatory": false,
   "minOsVersion": {
     "windows": "Windows 10 (1809+)",
@@ -15,40 +15,40 @@
   ],
   "platforms": {
     "linux-x86_64": {
-      "version": "0.1.17",
+      "version": "0.1.18",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IGNhbmV5LWhhcm5lc3MgbGludXgteDg2XzY0IHNpZ25hdHVyZQ==",
-      "url": "https://github.com/benardc85/CaneyHarness/releases/download/v0.1.17/Caney.Harness_0.1.17_amd64.deb",
-      "sha256": "2c9cec9a73dacacb54fd84af6b6c42aabb05fec0fe9ecf59bc7d3adc0379b0fe",
-      "sizeBytes": 75634672,
+      "url": "https://github.com/benardc85/CaneyHarness/releases/download/v0.1.18/Caney.Harness_0.1.18_amd64.deb",
+      "sha256": "c891d329a2ead9acca94c85384f9b68c95765e871c7cc990ee248fadcfdee841",
+      "sizeBytes": 75787482,
       "format": "deb",
-      "fileName": "Caney Harness_0.1.17_amd64.deb"
+      "fileName": "Caney Harness_0.1.18_amd64.deb"
     },
     "darwin-aarch64": {
-      "version": "0.1.17",
+      "version": "0.1.18",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IGNhbmV5LWhhcm5lc3MgZGFyd2luLWFhcmNoNjQgc2lnbmF0dXJl",
-      "url": "https://github.com/benardc85/CaneyHarness/releases/download/v0.1.17/Caney.Harness_0.1.17_aarch64.dmg",
-      "sha256": "fce24ddb200c8966c9e7d91b18c2351b36c859cc48433b65d446936c38ec4901",
-      "sizeBytes": 61087664,
+      "url": "https://github.com/benardc85/CaneyHarness/releases/download/v0.1.18/Caney.Harness_0.1.18_aarch64.dmg",
+      "sha256": "1fcd304268e6a3373b94a17bcea47eb9725c99a542f7623b2004dd2b2a10293b",
+      "sizeBytes": 61210603,
       "format": "dmg",
-      "fileName": "Caney Harness_0.1.17_aarch64.dmg"
+      "fileName": "Caney Harness_0.1.18_aarch64.dmg"
     },
     "windows-x86_64": {
-      "version": "0.1.17",
+      "version": "0.1.18",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IGNhbmV5LWhhcm5lc3Mgd2luZG93cy14ODZfNjQgc2lnbmF0dXJl",
-      "url": "https://github.com/benardc85/CaneyHarness/releases/download/v0.1.17/Caney.Harness_0.1.17_x64-setup.exe",
-      "sha256": "c12d7d71250c67a0e7d66bde9a80ae2dff62a9635fda9a1f9f3e0911356ff20b",
-      "sizeBytes": 58040178,
+      "url": "https://github.com/benardc85/CaneyHarness/releases/download/v0.1.18/Caney.Harness_0.1.18_x64-setup.exe",
+      "sha256": "7d2cc863bad3442fcfaebab3301f75a6c2062d77244dd67bd70e63c0dec26f8a",
+      "sizeBytes": 58187084,
       "format": "exe",
-      "fileName": "Caney Harness_0.1.17_x64-setup.exe"
+      "fileName": "Caney Harness_0.1.18_x64-setup.exe"
     },
     "darwin-x86_64": {
-      "version": "0.1.17",
+      "version": "0.1.18",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IGNhbmV5LWhhcm5lc3MgZGFyd2luLXg4Nl82NCBzaWduYXR1cmU=",
-      "url": "https://github.com/benardc85/CaneyHarness/releases/download/v0.1.17/Caney.Harness_0.1.17_x64.dmg",
-      "sha256": "e5e3d4899ad87f0253528d3a413ebf4bae6a7382fd8235bdb65902546ea13041",
-      "sizeBytes": 64290232,
+      "url": "https://github.com/benardc85/CaneyHarness/releases/download/v0.1.18/Caney.Harness_0.1.18_x64.dmg",
+      "sha256": "dd0d24e70909b52725520814575a8e9a28a7594c03a8661b130a6104d2ed9aed",
+      "sizeBytes": 64436132,
       "format": "dmg",
-      "fileName": "Caney Harness_0.1.17_x64.dmg"
+      "fileName": "Caney Harness_0.1.18_x64.dmg"
     }
   }
 }
